@@ -18,7 +18,7 @@
 
 <br/><br/>
 
-[![GitHub](https://img.shields.io/badge/GitHub-171421?style=for-the-badge&logo=github&logoColor=white)](https://github.com/jbrasileiro007)
+
 [![Portfolio](https://img.shields.io/badge/Portf%C3%B3lio-8B72B8?style=for-the-badge&logo=googlechrome&logoColor=white)](https://jbrasileiro007.github.io/portifolio/)
 
 </div>
